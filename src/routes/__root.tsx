@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "589 Academy";
+const APP_NAME = "Ahza Academy";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "589 Academy is its own house: three beginner tracks, and a revenue desk linked to each program.",
+          "AirBase of trust. Ahza Academy shows the connected Coinbase figures and does not invent a profit.",
       },
       { name: "theme-color", content: "#0c1116" },
     ],

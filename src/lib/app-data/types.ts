@@ -11,6 +11,7 @@ export const ConnectorType = {
   Outlook: "Outlook",
   OutlookCalendar: "OutlookCalendar",
   MicrosoftTeams: "MicrosoftTeams",
+  Coinbase: "Coinbase",
   Mcp: "Mcp",
 } as const;
 

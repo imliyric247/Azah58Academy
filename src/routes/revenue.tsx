@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { RevenueDesk } from "@/components/revenue-desk";
+import { BoardStrip } from "@/components/board-strip";
 import { SiteFrame } from "@/components/site-frame";
 import type { ProgramFilter } from "@/data/ledger";
 
@@ -12,23 +12,15 @@ export const Route = createFileRoute("/revenue")({
     return { program: "all" };
   },
   head: () => ({
-    meta: [{ title: "Revenue desk · 589 Academy" }],
+    meta: [{ title: "AirBase of trust · Ahza Academy" }],
   }),
   component: RevenuePage,
 });
 
 function RevenuePage() {
-  const { program } = Route.useSearch();
-  const navigate = Route.useNavigate();
-
   return (
     <SiteFrame>
-      <RevenueDesk
-        program={program}
-        onProgram={(next) => {
-          void navigate({ search: { program: next } });
-        }}
-      />
+      <BoardStrip />
     </SiteFrame>
   );
 }
